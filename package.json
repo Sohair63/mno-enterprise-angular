@@ -3,7 +3,7 @@
   "version": "2.0.0-dev",
   "scripts": {
     "postinstall": "bower install --quiet --config.interactive=false",
-    "build": "node init && gulp",
+    "build": "gulp",
     "serve": "gulp serve",
     "serve:dist": "gulp serve:dist",
     "theme-previewer": "gulp theme-previewer",
